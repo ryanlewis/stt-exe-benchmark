@@ -21,7 +21,7 @@ moonshine = ["useful-moonshine-onnx>=0.2.0", "onnxruntime>=1.18"]
 vosk = ["vosk>=0.3.45"]
 whispercpp = ["pywhispercpp>=1.2"]
 all = [
-    "sherpa-onnx==2.0.3",
+    "sherpa-onnx==2.0.4",
     "faster-whisper==1.2.1",
     "useful-moonshine-onnx==20251121",
     "onnxruntime==1.32.0",
